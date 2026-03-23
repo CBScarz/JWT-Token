@@ -1,0 +1,34 @@
+# Binaries
+bin/
+obj/
+*.dll
+*.exe
+*.o
+*.so
+
+# Dependencies
+.vs/
+.vscode/
+node_modules/
+
+# IDE
+*.user
+*.ncb
+*.aps
+*.vcproj
+*.sln.cache
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment and Configuration
+appsettings.json
+appsettings.Development.json
+!appsettings.Development.json.example
+.env
+.env.local
+
+# Logs
+logs/
+*.log
